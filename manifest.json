@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Select to Finnish",
+  "version": "1.0.0",
+  "description": "Select a word or sentence and translate it into Finnish without translating the whole page.",
+  "permissions": ["contextMenus"],
+  "host_permissions": ["https://translate.googleapis.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["content.js"], "all_frames": true }
+  ]
+}
